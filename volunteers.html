@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volunteers — HopeRoots</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">HopeRoots <span>🌱</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="causes.html">Causes</a></li>
+      <li><a href="donate.html">Donate</a></li>
+      <li><a href="volunteers.html">Volunteers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="donate.html" class="nav-donate">Donate Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- Volunteer Section -->
+  <section id="volunteer">
+    <div class="volunteer-grid">
+      <div class="volunteer-info">
+        <div class="section-tag">Join Our Team</div>
+        <h2>Become a Volunteer</h2>
+        <p>Your time and skills can make a real difference. Join our community of dedicated volunteers who are passionate about creating positive change. Whether you have a few hours or want to commit long-term, there's a place for you.</p>
+        <div class="volunteer-benefits">
+          <div class="benefit">
+            <div class="benefit-icon">🤝</div>
+            <h4>Make an Impact</h4>
+            <p>Directly contribute to meaningful projects that change lives</p>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">📈</div>
+            <h4>Gain Experience</h4>
+            <p>Develop new skills and gain valuable professional experience</p>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">🌍</div>
+            <h4>Connect Globally</h4>
+            <p>Join a worldwide network of like-minded change-makers</p>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">❤️</div>
+            <h4>Feel Fulfilled</h4>
+            <p>Experience the joy of giving back and making a difference</p>
+          </div>
+        </div>
+      </div>
+      <div class="volunteer-form-wrap">
+        <div class="form-title">Volunteer Registration</div>
+        <div class="form-subtitle">Tell us about yourself and how you'd like to help</div>
+        <form action="volunteer.php" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first_name">First Name</label>
+              <input type="text" id="first_name" name="first_name" required>
+            </div>
+            <div class="form-group">
+              <label for="last_name">Last Name</label>
+              <input type="text" id="last_name" name="last_name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="age">Age</label>
+              <input type="number" id="age" name="age" min="16" max="100">
+            </div>
+            <div class="form-group">
+              <label for="location">Location</label>
+              <input type="text" id="location" name="location" placeholder="City, State/Country">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="availability">Availability</label>
+            <select id="availability" name="availability" required>
+              <option value="">Select availability...</option>
+              <option value="weekends">Weekends only</option>
+              <option value="weekdays">Weekdays only</option>
+              <option value="evenings">Evenings</option>
+              <option value="flexible">Flexible schedule</option>
+              <option value="full-time">Full-time volunteer</option>
+              <option value="remote">Remote work only</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="skills">Skills & Interests</label>
+            <select id="skills" name="skills[]" multiple required>
+              <option value="education">Education & Teaching</option>
+              <option value="healthcare">Healthcare & Medical</option>
+              <option value="construction">Construction & Building</option>
+              <option value="fundraising">Fundraising & Events</option>
+              <option value="marketing">Marketing & Communications</option>
+              <option value="technology">Technology & IT</option>
+              <option value="administration">Administration & Organization</option>
+              <option value="translation">Translation & Languages</option>
+              <option value="art">Art & Creative</option>
+              <option value="counseling">Counseling & Support</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="experience">Previous Volunteer Experience</label>
+            <textarea id="experience" name="experience" rows="3" placeholder="Tell us about your volunteer experience..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="motivation">Why do you want to volunteer with HopeRoots?</label>
+            <textarea id="motivation" name="motivation" rows="4" required placeholder="Share your motivation and what you hope to achieve..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="hear_about">How did you hear about us?</label>
+            <select id="hear_about" name="hear_about">
+              <option value="">Select option...</option>
+              <option value="website">Website</option>
+              <option value="social-media">Social Media</option>
+              <option value="friend">Friend/Family</option>
+              <option value="event">Event</option>
+              <option value="news">News/Media</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <button type="submit" class="vol-submit">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">HopeRoots <span>🌱</span></div>
+        <p>Empowering communities through sustainable development and compassionate action. Join us in creating lasting change.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="causes.html">Education</a></li>
+          <li><a href="causes.html">Healthcare</a></li>
+          <li><a href="causes.html">Clean Water</a></li>
+          <li><a href="causes.html">Food Security</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="volunteers.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="causes.html">Our Causes</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">Newsletter</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 HopeRoots. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">📘</a>
+        <a href="#" class="social-link">🐦</a>
+        <a href="#" class="social-link">📷</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

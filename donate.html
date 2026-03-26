@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate — HopeRoots</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">HopeRoots <span>🌱</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="causes.html">Causes</a></li>
+      <li><a href="donate.html">Donate</a></li>
+      <li><a href="volunteers.html">Volunteers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="donate.html" class="nav-donate">Donate Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- Donate Section -->
+  <section id="donate">
+    <div class="donate-grid">
+      <div class="donate-info">
+        <div class="section-tag">Make a Difference</div>
+        <h2>Your Support Changes Lives</h2>
+        <p>Every contribution, no matter the size, helps us create lasting impact in communities around the world. Your generosity funds education, healthcare, clean water, and sustainable development programs.</p>
+        <ul class="donate-perks">
+          <li>100% of donations go directly to programs</li>
+          <li>Tax-deductible receipts provided</li>
+          <li>Transparent impact reporting</li>
+          <li>Secure and encrypted transactions</li>
+        </ul>
+      </div>
+      <div class="donate-form-wrap">
+        <div class="form-title">Make Your Donation</div>
+        <div class="form-subtitle">Choose an amount or enter a custom donation</div>
+        <form action="donate.php" method="POST">
+          <div class="amount-grid">
+            <button type="button" class="amount-btn" data-amount="25">$25</button>
+            <button type="button" class="amount-btn" data-amount="50">$50</button>
+            <button type="button" class="amount-btn" data-amount="100">$100</button>
+            <button type="button" class="amount-btn" data-amount="250">$250</button>
+            <button type="button" class="amount-btn" data-amount="500">$500</button>
+            <button type="button" class="amount-btn other-amount">Other</button>
+          </div>
+          <div class="form-group">
+            <label for="amount">Donation Amount ($)</label>
+            <input type="number" id="amount" name="amount" min="1" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first_name">First Name</label>
+              <input type="text" id="first_name" name="first_name" required>
+            </div>
+            <div class="form-group">
+              <label for="last_name">Last Name</label>
+              <input type="text" id="last_name" name="last_name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+          <div class="form-group">
+            <label for="cause">Support a Specific Cause (Optional)</label>
+            <select id="cause" name="cause">
+              <option value="">Choose a cause...</option>
+              <option value="education">Education for All</option>
+              <option value="water">Clean Water Access</option>
+              <option value="healthcare">Healthcare Access</option>
+              <option value="food">Food Security</option>
+              <option value="shelter">Shelter & Housing</option>
+              <option value="environment">Environmental Protection</option>
+              <option value="general">General Fund</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message (Optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Share why you're supporting HopeRoots..."></textarea>
+          </div>
+          <button type="submit" class="donate-submit">Complete Donation</button>
+          <div class="secure-note">
+            <span>🔒</span> Your information is secure and encrypted
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">HopeRoots <span>🌱</span></div>
+        <p>Empowering communities through sustainable development and compassionate action. Join us in creating lasting change.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="causes.html">Education</a></li>
+          <li><a href="causes.html">Healthcare</a></li>
+          <li><a href="causes.html">Clean Water</a></li>
+          <li><a href="causes.html">Food Security</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="volunteers.html">Volunteer</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="causes.html">Our Causes</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">Newsletter</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 HopeRoots. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">📘</a>
+        <a href="#" class="social-link">🐦</a>
+        <a href="#" class="social-link">📷</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Donation form interaction
+    const amountBtns = document.querySelectorAll('.amount-btn');
+    const amountInput = document.getElementById('amount');
+
+    amountBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        amountBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        
+        if (btn.classList.contains('other-amount')) {
+          amountInput.value = '';
+          amountInput.focus();
+        } else {
+          const amount = btn.dataset.amount;
+          amountInput.value = amount;
+        }
+      });
+    });
+
+    amountInput.addEventListener('input', () => {
+      amountBtns.forEach(b => b.classList.remove('active'));
+    });
+  </script>
+</body>
+</html>
